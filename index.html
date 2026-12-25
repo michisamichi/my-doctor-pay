@@ -355,7 +355,7 @@ function taxPage(){
  </section>
  <section class="card">
   <div class="card-head"><h2>ふるさと納税</h2><span class="pill amber">年間の概算</span></div>
-  <div class="green"><span>寄附上限</span><strong>${money(r.donation.cap)}</strong><small>${refund?'年末調整の還付金は上限に影響しません':'確定給与と今後の見込みから試算'}</small></div>
+  <div class="green"><span>寄附上限</span><strong>${money(r.donation.cap)}</strong><small>${refund?'':'確定給与と今後の見込みから試算'}</small></div>
   ${taxLine('確定給与',r.confirmedGross)}
   ${taxLine('未確定予想＋追加収入',r.unconfirmedGross+p.extraIncome)}
   ${taxLine('社保（実績＋予定）',r.actualSocial+p.futureSocial)}
